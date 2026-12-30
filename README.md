@@ -5,6 +5,7 @@ I build responsive websites with React, write tools in Python and C++, and have 
 
 ### Projects
 - **[Georgian Document Assistant](https://github.com/TV1LDO/georgian-document-assistant)**: local Georgian-language document search with React, FastAPI and multilingual embeddings, with page citations
+- **[spend](https://github.com/TV1LDO/spend)**: command-line expense tracker in Python with SQLite, monthly reports and tests
 - **[Cinnelle Patisserie](https://cinnelle.netlify.app)**: responsive website for a patisserie in Kutaisi
 - **[Tatuli's Bakery](https://tatulis-bakery.netlify.app)**: website for a custom-cake bakery
 - **[SearchProgram](https://github.com/TV1LDO/SearchProgram)**: Qt/C++ desktop app that finds words in text files
